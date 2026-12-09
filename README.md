@@ -8,7 +8,8 @@ from `main`). No domain yet: Luis postponed buying typescore.app (9 Dec 2026).
 | `index.html`, `es/index.html` | Home pages (English, Spanish): list of articles and the Google Play link |
 | `<slug>/`, `es/<slug>/` | Articles, generated (see below) |
 | `site.css`, `icon-192.png`, `feature-*.png` | Style, icon and share images (from the app repository's `play/graphics`) |
-| `sitemap.xml` | Generated with the articles |
+| `sitemap.xml` | Generated with the articles; submitted in Search Console |
+| `google03d971c0141f7b35.html` | Search Console ownership file (URL-prefix property, personal Google account): do not remove |
 
 ## Articles
 
