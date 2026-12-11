@@ -32,4 +32,4 @@ tr:last-child td{border-bottom:0}
 .more a{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;color:var(--navy);font-weight:700;text-decoration:none}
 .more a span{display:block;font-weight:400;color:var(--muted);font-size:15px;margin-top:2px}
 footer{font-size:14px;color:var(--muted);padding-bottom:40px}
-@media (max-width:480px){body{font-size:16px}.lead{font-size:18px}th,td{padding:8px 10px}}
+@media (max-width:480px){body{font-size:16px}.lead{font-size:18px}th,td{padding:8px 10px}table.grid{font-size:14px}table.grid th,table.grid td{padding:7px 6px}}
