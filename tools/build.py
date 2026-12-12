@@ -59,7 +59,8 @@ T = {
     ),
 }
 # Order of the language list; texts of the other languages in tools/texts/<lang>.json (same keys as T["en"]).
-ORDER = ["en", "es", "pt", "fr", "de", "it", "nl", "pl", "tr", "id", "ru", "uk", "sv", "ro"]
+ORDER = ["en", "es", "pt", "fr", "de", "it", "nl", "pl", "tr", "id", "ru", "uk", "sv", "ro",
+         "cs", "sk", "hu", "el", "bg", "da", "fi", "nb", "ms", "fil", "hr", "sr", "ca", "vi"]
 for _code in ORDER[2:]:
     _f = SITE / "tools" / "texts" / f"{_code}.json"
     if _f.exists():

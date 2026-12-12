@@ -1,0 +1,16 @@
+{
+  "locale": "hr_HR",
+  "play_hl": "&hl=hr",
+  "nav": "Članci",
+  "lang_link": "Hrvatski",
+  "cta_h": "Izmjeri svoju brzinu s TypeScoreom",
+  "cta": "TypeScore je besplatan test brzine tipkanja za Android, bez oglasa. Mjeri tvoje riječi u minuti na tipkovnici koju već koristiš i pamti kako tipkaš: kojom aplikacijom za tipkovnicu, tipkama ili klizanjem, s autoispravkom ili bez njega. Nakon nekoliko testova kaže ti koji ti je način brži.",
+  "cta_btn": "Preuzmi na Google Playu",
+  "more": "Još članaka",
+  "source": "Podaci iz rada: Palin, Feit, Kim, Kristensson i Oulasvirta, „How do People Type on Mobile Devices? Observations from a Study with 37,000 Volunteers”, MobileHCI 2019",
+  "foot": "TypeScore je osobni projekt autora LR.",
+  "home_title": "TypeScore: brzina tipkanja na mobitelu, objašnjeno",
+  "home_desc": "Kratki članci o brzini tipkanja na mobitelu, temeljeni na istraživanju 37.000 ljudi: dobar rezultat u r/min, klizanje ili tipke, autoispravak i brže tipkanje.",
+  "home_h1": "Tipkanje na mobitelu u brojkama",
+  "home_lead": "Kratki odgovori na pitanja o tipkanju na mobitelu, iz sveučilišnog istraživanja 37.000 ljudi, i aplikacija kojom možeš izmjeriti svoju brzinu."
+}

@@ -1,0 +1,16 @@
+{
+  "locale": "hu_HU",
+  "play_hl": "&hl=hu",
+  "nav": "Cikkek",
+  "lang_link": "Magyar",
+  "cta_h": "Mérd le a sajátodat a TypeScore-ral",
+  "cta": "A TypeScore ingyenes gépelési sebesség teszt Androidra, reklámok nélkül. Azzal a billentyűzettel méri a szó/perc sebességedet, amit amúgy is használsz, és megjegyzi, hogyan gépeltél: melyik billentyűzet appal, koppintással vagy csúsztatással, autojavítással vagy anélkül. Néhány teszt után megmondja, melyik módon vagy a leggyorsabb.",
+  "cta_btn": "Töltsd le a Google Playről",
+  "more": "További cikkek",
+  "source": "Adatok: Palin, Feit, Kim, Kristensson és Oulasvirta, „How do People Type on Mobile Devices? Observations from a Study with 37,000 Volunteers”, MobileHCI 2019",
+  "foot": "A TypeScore LR személyes projektje.",
+  "home_title": "TypeScore: gépelési sebesség telefonon, érthetően",
+  "home_desc": "Rövid cikkek a telefonos gépelési sebességről egy 37 000 fős kutatás alapján: mi számít gyorsnak, csúsztatás vagy koppintás, autojavítás és gyorsabb gépelés.",
+  "home_h1": "Gépelés telefonon, számokban",
+  "home_lead": "Rövid válaszok arra, amit az emberek a telefonos gépelésről kérdeznek, egy 37 000 fős egyetemi kutatás alapján, és egy app, amellyel a sajátodat is lemérheted."
+}

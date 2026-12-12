@@ -1,0 +1,16 @@
+{
+  "locale": "fi_FI",
+  "play_hl": "&hl=fi",
+  "nav": "Artikkelit",
+  "lang_link": "Suomi",
+  "cta_h": "Mittaa omasi TypeScorella",
+  "cta": "TypeScore on ilmainen kirjoitusnopeustesti Androidille, ilman mainoksia. Se mittaa, montako sanaa minuutissa kirjoitat sillä näppäimistöllä, jota jo käytät, ja muistaa, miten kirjoitit: millä näppäimistösovelluksella, napauttamalla vai liukukirjoituksella, automaattikorjauksen kanssa tai ilman. Muutaman testin jälkeen se kertoo, mikä tapa on sinulle nopein.",
+  "cta_btn": "Lataa Google Playsta",
+  "more": "Lisää artikkeleita",
+  "source": "Luvut: Palin, Feit, Kim, Kristensson ja Oulasvirta, ”How do People Type on Mobile Devices? Observations from a Study with 37,000 Volunteers”, MobileHCI 2019",
+  "foot": "TypeScore on LR:n henkilökohtainen projekti.",
+  "home_title": "TypeScore: kirjoitusnopeus puhelimella selitettynä",
+  "home_desc": "Lyhyitä artikkeleita kirjoitusnopeudesta puhelimella 37 000 ihmisen tutkimuksen pohjalta: mikä on nopeaa, liukukirjoitus vai napautus ja automaattikorjaus.",
+  "home_h1": "Puhelimella kirjoittaminen lukuina",
+  "home_lead": "Lyhyet vastaukset siihen, mitä ihmiset kysyvät puhelimella kirjoittamisesta, yliopiston tutkimuksesta, jossa oli mukana 37 000 ihmistä, ja sovellus oman nopeutesi mittaamiseen."
+}

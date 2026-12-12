@@ -1,0 +1,16 @@
+{
+  "locale": "sr_RS",
+  "play_hl": "&hl=sr",
+  "nav": "Članci",
+  "lang_link": "Srpski",
+  "cta_h": "Izmeri svoju brzinu uz TypeScore",
+  "cta": "TypeScore je besplatan test brzine kucanja za Android, bez reklama. Meri koliko reči u minutu kucaš na tastaturi koju već koristiš i pamti kako kucaš: koja aplikacija za tastaturu, tasteri ili prevlačenje, sa autokorekcijom ili bez nje. Posle nekoliko testova kaže ti koji način je za tebe brži.",
+  "cta_btn": "Preuzmi sa Google Play",
+  "more": "Još članaka",
+  "source": "Podaci iz rada: Palin, Feit, Kim, Kristensson i Oulasvirta, „How do People Type on Mobile Devices? Observations from a Study with 37,000 Volunteers“, MobileHCI 2019",
+  "foot": "TypeScore je lični projekat autora LR.",
+  "home_title": "TypeScore: sve o brzini kucanja na telefonu",
+  "home_desc": "Kratki članci o brzini kucanja na telefonu, zasnovani na studiji sa 37.000 ljudi: dobra brzina, prevlačenje ili tasteri, autokorekcija i kako brže kucati.",
+  "home_h1": "Kucanje na telefonu u brojkama",
+  "home_lead": "Kratki odgovori na pitanja o kucanju na telefonu, iz univerzitetske studije sa 37.000 ljudi, i aplikacija kojom meriš svoju brzinu."
+}

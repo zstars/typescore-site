@@ -1,0 +1,16 @@
+{
+  "locale": "vi_VN",
+  "play_hl": "&hl=vi",
+  "nav": "Bài viết",
+  "lang_link": "Tiếng Việt",
+  "cta_h": "Đo tốc độ của bạn với TypeScore",
+  "cta": "TypeScore là ứng dụng kiểm tra tốc độ gõ phím miễn phí cho Android, không quảng cáo. Ứng dụng đo số từ mỗi phút của bạn với bàn phím bạn vẫn dùng (gõ Telex hay VNI đều được) và ghi nhớ cách bạn đã gõ: bằng ứng dụng bàn phím nào, gõ phím hay vuốt, có hay không có tự động sửa. Sau vài bài kiểm tra, ứng dụng cho bạn biết cách nào nhanh hơn với bạn.",
+  "cta_btn": "Tải trên Google Play",
+  "more": "Bài viết khác",
+  "source": "Số liệu từ Palin, Feit, Kim, Kristensson và Oulasvirta, “How do People Type on Mobile Devices? Observations from a Study with 37,000 Volunteers”, MobileHCI 2019",
+  "foot": "TypeScore là dự án cá nhân của LR.",
+  "home_title": "TypeScore: tốc độ gõ phím trên điện thoại, giải thích dễ hiểu",
+  "home_desc": "Bài viết ngắn về tốc độ gõ phím trên điện thoại, dựa trên nghiên cứu với 37.000 người: thế nào là nhanh, vuốt hay gõ phím, tự động sửa và cách gõ nhanh hơn.",
+  "home_h1": "Gõ phím trên điện thoại, qua các con số",
+  "home_lead": "Câu trả lời ngắn cho những điều mọi người hay thắc mắc về gõ phím trên điện thoại, từ một nghiên cứu đại học với 37.000 người, và một ứng dụng để đo tốc độ của chính bạn."
+}

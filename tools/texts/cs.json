@@ -1,0 +1,16 @@
+{
+  "locale": "cs_CZ",
+  "play_hl": "&hl=cs",
+  "nav": "Články",
+  "lang_link": "Čeština",
+  "cta_h": "Změř si tu svou s TypeScore",
+  "cta": "TypeScore je bezplatný test rychlosti psaní pro Android, bez reklam. Měří tvoje slova za minutu na klávesnici, kterou už používáš, a pamatuje si, jak píšeš: v jaké aplikaci klávesnice, ťukáním, nebo tahem, s autokorekcí, nebo bez ní. Po pár testech ti řekne, který způsob je pro tebe rychlejší.",
+  "cta_btn": "Stáhnout na Google Play",
+  "more": "Další články",
+  "source": "Data z práce: Palin, Feit, Kim, Kristensson a Oulasvirta, „How do People Type on Mobile Devices? Observations from a Study with 37,000 Volunteers“, MobileHCI 2019",
+  "foot": "TypeScore je osobní projekt LR.",
+  "home_title": "TypeScore: rychlost psaní na mobilu, vysvětlená",
+  "home_desc": "Krátké články o rychlosti psaní na mobilu podložené studií 37 000 lidí: co je rychlé, psaní tahem, nebo ťukání, autokorekce a jak psát rychleji.",
+  "home_h1": "Psaní na mobilu v číslech",
+  "home_lead": "Krátké odpovědi na to, co lidi zajímá o psaní na mobilu, z univerzitní studie 37 000 lidí, a aplikace, se kterou si změříš tu svou."
+}
