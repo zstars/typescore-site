@@ -1,0 +1,16 @@
+{
+  "locale": "tr_TR",
+  "play_hl": "&hl=tr",
+  "nav": "Yazılar",
+  "lang_link": "Türkçe",
+  "cta_h": "Kendi hızını TypeScore ile ölç",
+  "cta": "TypeScore, Android için ücretsiz ve reklamsız bir yazma hızı testi. Zaten kullandığın klavyeyle dakikada kaç kelime yazdığını ölçer ve nasıl yazdığını hatırlar: hangi klavye uygulamasıyla, dokunarak mı kaydırarak mı, otomatik düzeltmeyle mi düzeltmesiz mi. Birkaç testten sonra senin için hangi yolun daha hızlı olduğunu söyler.",
+  "cta_btn": "Google Play’den indir",
+  "more": "Diğer yazılar",
+  "source": "Veriler: Palin, Feit, Kim, Kristensson ve Oulasvirta, “How do People Type on Mobile Devices? Observations from a Study with 37,000 Volunteers”, MobileHCI 2019",
+  "foot": "TypeScore, LR’nin kişisel bir projesidir.",
+  "home_title": "TypeScore: telefonda yazma hızı, anlaşılır biçimde",
+  "home_desc": "Telefonda yazma hızı üzerine, 37.000 kişilik bir çalışmaya dayanan kısa yazılar: iyi k/dk kaç, kaydırma mı dokunma mı, otomatik düzeltme ve daha hızlı yazmanın yolları.",
+  "home_h1": "Telefonda yazmak, rakamlarla",
+  "home_lead": "Telefonda yazmayla ilgili sık sorulan sorulara 37.000 kişilik bir üniversite çalışmasından kısa cevaplar ve kendi hızını ölçmen için bir uygulama."
+}

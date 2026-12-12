@@ -1,16 +1,16 @@
 #!/usr/bin/env python3
-"""Builds the TypeScore site from _src/<lang>/*.html (lang: en, es).
+"""Builds the TypeScore site from _src/<lang>/*.html (en, es, and the languages in tools/texts/<lang>.json).
 
 Each source starts with `key: value` lines, then `---`, then the HTML body:
   title, description   <title> and meta description (keep the description under ~155 characters)
   h1, lead             the page heading and the line under it
   order                position in the article list
-  pair                 slug of the same article in the other language (for hreflang links)
+  pair                 slug of the same article in English (for hreflang links; English pages: any value)
 
-English pages go to /<slug>/, Spanish ones to /es/<slug>/. The script also writes both home pages and sitemap.xml
+English pages go to /<slug>/, the others to /<lang>/<slug>/. The script also writes every home page and sitemap.xml
 (a project site cannot have its own robots.txt). Usage: python3 tools/build.py
 """
-import html, re
+import html, json, re
 from pathlib import Path
 
 SITE = Path(__file__).resolve().parent.parent
@@ -20,8 +20,8 @@ PAPER = "https://doi.org/10.1145/3338286.3340120"
 
 T = {
     "en": dict(
-        prefix="", locale="en_US", other="es", play_hl="&hl=en",
-        nav="Articles", lang_link="Español",
+        prefix="", locale="en_US", play_hl="&hl=en",
+        nav="Articles", lang_link="English",
         cta_h="Measure yours with TypeScore",
         cta=("TypeScore is a free typing speed test for Android, with no ads. It measures your words per minute with "
              "the keyboard you already use and remembers how you typed: which keyboard app, tapping or swiping, with "
@@ -39,8 +39,8 @@ T = {
                   "37,000 people, and an app to measure your own.",
     ),
     "es": dict(
-        prefix="es/", locale="es_ES", other="en", play_hl="&hl=es",
-        nav="Artículos", lang_link="English",
+        prefix="es/", locale="es_ES", play_hl="&hl=es",
+        nav="Artículos", lang_link="Español",
         cta_h="Mide la tuya con TypeScore",
         cta=("TypeScore es un test de velocidad de escritura gratis para Android, sin anuncios. Mide tus palabras "
              "por minuto con el teclado que ya usas y recuerda cómo escribiste: con qué app de teclado, tocando o "
@@ -58,6 +58,13 @@ T = {
                   "estudio universitario de 37.000 personas, y una app para medir la tuya.",
     ),
 }
+# Order of the language list; texts of the other languages in tools/texts/<lang>.json (same keys as T["en"]).
+ORDER = ["en", "es", "pt", "fr", "de", "it", "nl", "pl", "tr", "id", "ru", "uk", "sv", "ro"]
+for _code in ORDER[2:]:
+    _f = SITE / "tools" / "texts" / f"{_code}.json"
+    if _f.exists():
+        T[_code] = {**json.loads(_f.read_text(encoding="utf-8")), "prefix": f"{_code}/"}
+T = {c: T[c] for c in ORDER if c in T}
 
 
 def parse(path):
@@ -71,9 +78,9 @@ def url(lang, slug=""):
     return BASE + T[lang]["prefix"] + (slug + "/" if slug else "")
 
 
-def page(lang, title, description, canonical, alt_url, h1, lead, content, depth, kind="article"):
+def page(lang, title, description, canonical, alts, h1, lead, content, depth, kind="article"):
+    """alts: {lang: url} of the same page in every language that has it (this one included)."""
     t, up = T[lang], "../" * depth
-    other = T[lang]["other"]
     ld = ""
     if kind == "article":
         ld = ('<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article",'
@@ -83,6 +90,10 @@ def page(lang, title, description, canonical, alt_url, h1, lead, content, depth,
         ld = ('<script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication",'
               '"name":"TypeScore: Typing Speed Test","operatingSystem":"Android","applicationCategory":"UtilitiesApplication",'
               f'"offers":{{"@type":"Offer","price":"0","priceCurrency":"EUR"}},"installUrl":"{PLAY}","url":"{BASE}"}}</script>')
+    hreflang = "\n".join(f'<link rel="alternate" hreflang="{l}" href="{u}">' for l, u in alts.items())
+    default = alts.get("en", canonical)
+    langs = " · ".join(f'<a href="{u}" hreflang="{l}" lang="{l}">{html.escape(T[l]["lang_link"])}</a>' if l != lang
+                       else f'<strong>{html.escape(T[l]["lang_link"])}</strong>' for l, u in alts.items())
     return f"""<!doctype html>
 <html lang="{lang}">
 <head>
@@ -91,9 +102,8 @@ def page(lang, title, description, canonical, alt_url, h1, lead, content, depth,
 <title>{html.escape(title)}</title>
 <meta name="description" content="{html.escape(description)}">
 <link rel="canonical" href="{canonical}">
-<link rel="alternate" hreflang="{lang}" href="{canonical}">
-<link rel="alternate" hreflang="{other}" href="{alt_url}">
-<link rel="alternate" hreflang="x-default" href="{canonical if lang == 'en' else alt_url}">
+{hreflang}
+<link rel="alternate" hreflang="x-default" href="{default}">
 <link rel="icon" type="image/png" href="{up}icon-192.png">
 <meta property="og:type" content="{'article' if kind == 'article' else 'website'}">
 <meta property="og:title" content="{html.escape(title)}">
@@ -106,13 +116,14 @@ def page(lang, title, description, canonical, alt_url, h1, lead, content, depth,
 </head>
 <body>
 <header><a class="logo" href="{up}{t['prefix']}"><img src="{up}icon-192.png" alt="" width="28" height="28">TypeScore</a>
-<nav><a href="{alt_url}" hreflang="{other}" lang="{other}">{t['lang_link']}</a></nav></header>
+<nav><a href="#languages">{html.escape(t['lang_link'])}</a></nav></header>
 <main>
 <h1>{html.escape(h1)}</h1>
 <p class="lead">{html.escape(lead)}</p>
 {content}
 </main>
 <footer>
+<p class="langs" id="languages">{langs}</p>
 <p>{t['foot']} <a href="{PLAY}{t['play_hl']}">Google Play</a></p>
 </footer>
 </body>
@@ -139,30 +150,36 @@ def main():
     arts = {lang: sorted((parse(p) for p in (SITE / "_src" / lang).glob("*.html")), key=lambda a: a[0]["order"])
             for lang in T}
     metas = {lang: [m for m, _ in arts[lang]] for lang in T}
+    key = lambda lang, m: m["slug"] if lang == "en" else m["pair"]  # an article's id is its English slug
+    english = {m["slug"] for m in metas["en"]}
+    group = {}
+    for lang in T:
+        for m in metas[lang]:
+            assert key(lang, m) in english, f"{lang}/{m['slug']}: pair {m['pair']} is not an English slug"
+            group.setdefault(key(lang, m), {})[lang] = url(lang, m["slug"])
+    homes = {lang: url(lang) for lang in T}
     urls = []
     for lang in T:
         t = T[lang]
+        depth_home = int(lang != "en")
         for meta, body in arts[lang]:
-            other = t["other"]
-            assert any(m["slug"] == meta["pair"] for m in metas[other]), f"{lang}/{meta['slug']}: pair {meta['pair']} missing"
             src = (f'<p class="source">{t["source"]} (<a href="{PAPER}">DOI 10.1145/3338286.3340120</a>).</p>')
             content = (body + "\n" + src + "\n" + cta(lang) +
                        f'\n<h2>{t["more"]}</h2>\n<ul class="more">{items(lang, metas[lang], meta["slug"])}</ul>')
             d = SITE / t["prefix"] / meta["slug"]
             d.mkdir(parents=True, exist_ok=True)
-            depth = 1 + (lang == "es")
             (d / "index.html").write_text(page(lang, meta["title"], meta["description"], url(lang, meta["slug"]),
-                                               url(other, meta["pair"]), meta["h1"], meta["lead"], content, depth))
+                                               group[key(lang, meta)], meta["h1"], meta["lead"], content, depth_home + 1))
             urls.append(url(lang, meta["slug"]))
         home = f'<ul class="more">{items(lang, metas[lang])}</ul>\n' + cta(lang)
         (SITE / t["prefix"]).mkdir(exist_ok=True)
-        (SITE / t["prefix"] / "index.html").write_text(page(lang, t["home_title"], t["home_desc"], url(lang), url(t["other"]),
-                                                            t["home_h1"], t["home_lead"], home, int(lang == "es"), "home"))
+        (SITE / t["prefix"] / "index.html").write_text(page(lang, t["home_title"], t["home_desc"], url(lang), homes,
+                                                            t["home_h1"], t["home_lead"], home, depth_home, "home"))
         urls.append(url(lang))
     (SITE / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
                                       '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                       + "".join(f"<url><loc>{u}</loc></url>\n" for u in sorted(urls)) + "</urlset>\n")
-    print(f"{sum(len(m) for m in metas.values())} articles, {len(urls)} URLs")
+    print(f"{sum(len(m) for m in metas.values())} articles in {len(T)} languages, {len(urls)} URLs")
 
 
 if __name__ == "__main__":

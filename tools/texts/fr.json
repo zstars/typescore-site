@@ -1,0 +1,16 @@
+{
+  "locale": "fr_FR",
+  "play_hl": "&hl=fr",
+  "nav": "Articles",
+  "lang_link": "Français",
+  "cta_h": "Mesure la tienne avec TypeScore",
+  "cta": "TypeScore est un test de vitesse de frappe gratuit pour Android, sans pub. Il mesure tes mots par minute avec le clavier que tu utilises déjà et retient comment tu as tapé : avec quelle appli de clavier, en tapant ou en glissant, avec ou sans correcteur. Après quelques tests, il te dit quelle façon est la plus rapide pour toi.",
+  "cta_btn": "Disponible sur Google Play",
+  "more": "Plus d'articles",
+  "source": "Données de Palin, Feit, Kim, Kristensson et Oulasvirta, « How do People Type on Mobile Devices? Observations from a Study with 37,000 Volunteers », MobileHCI 2019",
+  "foot": "TypeScore est un projet personnel de LR.",
+  "home_title": "TypeScore : la vitesse de frappe sur mobile, expliquée",
+  "home_desc": "Des articles courts sur la vitesse de frappe sur mobile, d'après une étude de 37 000 personnes : ce qui est rapide, glisser ou taper, le correcteur et comment taper plus vite.",
+  "home_h1": "Taper sur son téléphone, en chiffres",
+  "home_lead": "Des réponses courtes aux questions qu'on se pose sur la frappe au téléphone, d'après une étude universitaire de 37 000 personnes, et une appli pour mesurer la tienne."
+}

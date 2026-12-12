@@ -1,0 +1,16 @@
+{
+  "locale": "sv_SE",
+  "play_hl": "&hl=sv",
+  "nav": "Artiklar",
+  "lang_link": "Svenska",
+  "cta_h": "Mät din egen med TypeScore",
+  "cta": "TypeScore är ett gratis skrivtest för Android, utan reklam. Appen mäter dina ord per minut med tangentbordet du redan använder och kommer ihåg hur du skrev: med vilken tangentbordsapp, med tryck eller svep, med eller utan autokorrigering. Efter några tester säger den vilket sätt som är snabbast för dig.",
+  "cta_btn": "Ladda ned på Google Play",
+  "more": "Fler artiklar",
+  "source": "Siffror från Palin, Feit, Kim, Kristensson och Oulasvirta, ”How do People Type on Mobile Devices? Observations from a Study with 37,000 Volunteers”, MobileHCI 2019",
+  "foot": "TypeScore är ett personligt projekt av LR.",
+  "home_title": "TypeScore: skrivhastighet på mobilen, förklarad",
+  "home_desc": "Korta artiklar om skrivhastighet på mobilen, med stöd i en studie med 37 000 personer: vad som är snabbt, svep eller tryck, autokorrigering och att skriva snabbare.",
+  "home_h1": "Att skriva på mobilen, i siffror",
+  "home_lead": "Korta svar på det folk undrar om att skriva på mobilen, från en universitetsstudie med 37 000 personer, och en app för att mäta din egen hastighet."
+}
