@@ -1,0 +1,16 @@
+{
+  "locale": "lv_LV",
+  "play_hl": "&hl=lv",
+  "nav": "Raksti",
+  "lang_link": "Latviešu",
+  "cta_h": "Izmēri savu ātrumu ar TypeScore",
+  "cta": "TypeScore ir bezmaksas rakstīšanas ātruma tests Android ierīcēm, bez reklāmām. Tas mēra, cik vārdu minūtē tu uzraksti ar tastatūru, ko jau lieto, un atceras, kā tu rakstīji: ar kuru tastatūras lietotni, ar pieskārieniem vai vilkšanu, ar autokorekciju vai bez tās. Pēc dažiem testiem tas pasaka, kurš veids tev ir ātrāks.",
+  "cta_btn": "Lejupielādē Google Play",
+  "more": "Vairāk rakstu",
+  "source": "Dati no raksta: Palin, Feit, Kim, Kristensson un Oulasvirta, „How do People Type on Mobile Devices? Observations from a Study with 37,000 Volunteers”, MobileHCI 2019",
+  "foot": "TypeScore ir LR personīgais projekts.",
+  "home_title": "TypeScore: rakstīšanas ātrums telefonā, izskaidrots",
+  "home_desc": "Īsi raksti par rakstīšanas ātrumu telefonā, balstīti pētījumā ar 37 000 cilvēku: labs v/min rezultāts, vilkšana vai pieskārieni, autokorekcija un ātrāka rakstīšana.",
+  "home_h1": "Rakstīšana telefonā skaitļos",
+  "home_lead": "Īsas atbildes uz jautājumiem par rakstīšanu telefonā no universitātes pētījuma ar 37 000 cilvēku un lietotne, ar kuru vari izmērīt savu ātrumu."
+}
