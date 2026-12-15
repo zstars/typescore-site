@@ -10,12 +10,20 @@ Each source starts with `key: value` lines, then `---`, then the HTML body:
 English pages go to /<slug>/, the others to /<lang>/<slug>/. The script also writes every home page and sitemap.xml
 (a project site cannot have its own robots.txt). Usage: python3 tools/build.py
 """
-import html, json, re
+import html, json, re, urllib.parse
 from pathlib import Path
 
 SITE = Path(__file__).resolve().parent.parent
 BASE = "https://zstars.github.io/typescore-site/"
 PLAY = "https://play.google.com/store/apps/details?id=com.lr.typescore"
+
+
+def play(lang, where):
+    """The Play link of a page, tagged so Play Console's acquisition reports show the site as the source: campaign is
+    the page language, medium the button (cta) or the footer link. The app reads only `c=` from the install referrer
+    (challenge links), so these tags never reach it."""
+    tags = f"utm_source=typescore_site&utm_medium={where}&utm_campaign={lang}"
+    return f"{PLAY}{T[lang]['play_hl']}&referrer={urllib.parse.quote(tags, safe='')}"
 PAPER = "https://doi.org/10.1145/3338286.3340120"
 
 T = {
@@ -126,7 +134,7 @@ def page(lang, title, description, canonical, alts, h1, lead, content, depth, ki
 </main>
 <footer>
 <p class="langs" id="languages">{langs}</p>
-<p>{t['foot']} <a href="{PLAY}{t['play_hl']}">Google Play</a></p>
+<p>{t['foot']} <a href="{play(lang, 'footer')}">Google Play</a></p>
 </footer>
 </body>
 </html>
@@ -140,7 +148,7 @@ def json_str(s):
 def cta(lang):
     t = T[lang]
     return (f'<section class="cta"><h2>{t["cta_h"]}</h2><p>{t["cta"]}</p>'
-            f'<a class="btn" href="{PLAY}{t["play_hl"]}">{t["cta_btn"]}</a></section>')
+            f'<a class="btn" href="{play(lang, "cta")}">{t["cta_btn"]}</a></section>')
 
 
 def items(lang, metas, current=None):
